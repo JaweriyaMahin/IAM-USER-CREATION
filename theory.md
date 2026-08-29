@@ -1,4 +1,4 @@
-IAM User — Complete Simple Theory
+IAM User — 
 1. Definition
 
 An IAM User is an identity created inside an AWS account for a specific person or application.
